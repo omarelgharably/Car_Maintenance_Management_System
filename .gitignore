@@ -1,0 +1,15 @@
+# CLion / CMake build output
+cmake-build-*/
+build/
+
+# CLion IDE settings (each teammate has their own)
+.idea/
+
+# macOS
+.DS_Store
+
+# Compiled binaries
+*.o
+*.out
+*.exe
+*.dSYM/
