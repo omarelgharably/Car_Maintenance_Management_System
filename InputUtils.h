@@ -5,6 +5,6 @@
 #include <iostream>
 using namespace std;
 
-// Input validation helpers (free functions, so each one must be marked inline).
+// Input validation helpers: declare them here, write their code in InputUtils.cpp.
 
 #endif
