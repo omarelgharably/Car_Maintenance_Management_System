@@ -4,7 +4,6 @@ project(CarMaintenanceCenter)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# LinkedList.h is a header-only template, so it has no .cpp file.
 add_executable(CarMaintenanceCenter
         main.cpp
         Product.cpp
