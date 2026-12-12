@@ -12,9 +12,25 @@ using namespace std;
 
 class FileManager {
 private:
+    string productsFile;
+    string customersFile;
+    string adminsFile;
+    string ordersFile;
 
 public:
+    FileManager();
 
+    void loadProducts(LinkedList<Product>& products);
+    void saveProducts(LinkedList<Product>& products);
+
+    void loadCustomers(LinkedList<Customer>& customers);
+    void saveCustomers(LinkedList<Customer>& customers);
+
+    void loadAdmins(LinkedList<Admin>& admins);
+    void saveAdmins(LinkedList<Admin>& admins);
+
+    void loadOrders(LinkedList<Order>& orders);
+    void saveOrders(LinkedList<Order>& orders);
 };
 
 #endif

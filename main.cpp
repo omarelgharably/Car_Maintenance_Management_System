@@ -1,7 +1,7 @@
-#include <iostream>
-using namespace std;
+#include "MaintenanceCenter.h"
 
 int main() {
-    cout << "Car Maintenance Center Management System" << endl;
+    MaintenanceCenter center;
+    center.run();
     return 0;
 }
