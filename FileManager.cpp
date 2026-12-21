@@ -16,6 +16,8 @@ void FileManager::loadProducts(LinkedList<Product>& products) {
     }
     string line;
     while (getline(file, line)) {
+        if (line != "" && line.back() == '\r')   // remove Windows line ending
+            line.pop_back();
         if (line != "")
             products.insertLast(Product::fromLine(line));
     }
@@ -43,6 +45,8 @@ void FileManager::loadCustomers(LinkedList<Customer>& customers) {
     }
     string line;
     while (getline(file, line)) {
+        if (line != "" && line.back() == '\r')   // remove Windows line ending
+            line.pop_back();
         if (line != "")
             customers.insertLast(Customer::fromLine(line));
     }
@@ -70,6 +74,8 @@ void FileManager::loadAdmins(LinkedList<Admin>& admins) {
     }
     string line;
     while (getline(file, line)) {
+        if (line != "" && line.back() == '\r')   // remove Windows line ending
+            line.pop_back();
         if (line != "")
             admins.insertLast(Admin::fromLine(line));
     }
@@ -96,6 +102,8 @@ void FileManager::loadOrders(LinkedList<Order>& orders) {
     }
     string line;
     while (getline(file, line)) {
+        if (line != "" && line.back() == '\r')   // remove Windows line ending
+            line.pop_back();
         if (line != "")
             orders.insertLast(Order::fromLine(line));
     }
