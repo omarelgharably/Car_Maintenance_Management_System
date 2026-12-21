@@ -27,6 +27,41 @@ public:
         head = nullptr;
     }
 
+    LinkedList(const LinkedList<T>& other) {
+        head = nullptr;
+        size = 0;
+        Node<T>* temp = other.head;
+        while (temp != nullptr) {
+            insertLast(temp->data);
+            temp = temp->next;
+        }
+    }
+
+    LinkedList<T>& operator=(const LinkedList<T>& other) {
+        if (this != &other) {
+            clear();
+            Node<T>* temp = other.head;
+            while (temp != nullptr) {
+                insertLast(temp->data);
+                temp = temp->next;
+            }
+        }
+        return *this;
+    }
+
+    ~LinkedList() {
+        clear();
+    }
+
+    void clear() {
+        while (head != nullptr) {
+            Node<T>* delptr = head;
+            head = head->next;
+            delete delptr;
+        }
+        size = 0;
+    }
+
     bool isEmpty() {
         return size == 0;
     }
