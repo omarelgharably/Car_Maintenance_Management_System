@@ -1,0 +1,5 @@
+O4701|C4701|P4701|Oil change service|ABC123|Toyota|P4701:Oil change service:1:13.000000:0;P4713:Engine oil:2:50.000000:1;P4714:Brake pads:1:80.000000:0
+O4702|C4701|P4702|Brake inspection|ABC123|Toyota|P4702:Brake inspection:1:16.000000:0
+O4703|C4701|P4704|Battery check|ABC123|Toyota|P4704:Battery check:1:22.000000:0;P4717:Battery:1:150.000000:0
+O4704|C4702|P4703|Tire rotation|XYZ789|Kia|P4703:Tire rotation:1:19.000000:0
+O4705|C4702|P4711|Car wash|XYZ789|Kia|P4711:Car wash:1:43.000000:0;P4718:Bulb:2:10.000000:0
